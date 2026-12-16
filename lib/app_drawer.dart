@@ -5,7 +5,12 @@ class AppDrawer extends StatelessWidget {
 
   const AppDrawer({super.key, required this.selectedIndex});
 
-  static const List<String> _routes = ['/', '/profil_example', '/profil_edit'];
+  static const List<String> _routes = [
+    '/',
+    '/profil_example',
+    '/profil_edit',
+    '/counter',
+  ];
 
   void _onItemClicked(BuildContext context, int index) {
     // Close the drawer
@@ -42,42 +47,10 @@ class AppDrawer extends StatelessWidget {
           icon: Icon(Icons.star),
           label: Text('Edit Profil'),
         ),
-        // const NavigationDrawerDestination(
-        //   icon: Icon(Icons.star),
-        //   label: Text('Example 03'),
-        // ),
-        // const NavigationDrawerDestination(
-        //   icon: Icon(Icons.star),
-        //   label: Text('Example 04'),
-        // ),
-        // const NavigationDrawerDestination(
-        //   icon: Icon(Icons.star),
-        //   label: Text('Example 05'),
-        // ),
-        // const NavigationDrawerDestination(
-        //   icon: Icon(Icons.star),
-        //   label: Text('Example 06'),
-        // ),
-        // const NavigationDrawerDestination(
-        //   icon: Icon(Icons.star),
-        //   label: Text('Example 07'),
-        // ),
-        // const NavigationDrawerDestination(
-        //   icon: Icon(Icons.star),
-        //   label: Text('Example 08'),
-        // ),
-        // const NavigationDrawerDestination(
-        //   icon: Icon(Icons.star),
-        //   label: Text('Example 09'),
-        // ),
-        // const NavigationDrawerDestination(
-        //   icon: Icon(Icons.star),
-        //   label: Text('Example 10'),
-        // ),
-        // const NavigationDrawerDestination(
-        //   icon: Icon(Icons.star),
-        //   label: Text('Example Salam'),
-        // ),
+        const NavigationDrawerDestination(
+          icon: Icon(Icons.star),
+          label: Text('Counter'),
+        ),
       ],
     );
   }

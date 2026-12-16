@@ -4,6 +4,7 @@ import 'app_drawer.dart';
 import 'profil_record.dart';
 import 'profil_example.dart';
 import 'profil_edit_example.dart';
+import 'counter.dart';
 
 void main() => runApp(const MyAppExamples());
 // void main() => runApp(const MyApp());
@@ -40,6 +41,7 @@ class _MyAppExamplesState extends State<MyAppExamples> {
             Navigator.pushNamed(context, "/profil_example");
           },
         ),
+        '/counter': (context) => CounterPage(),
       },
     );
   }
